@@ -2,21 +2,19 @@ import { Product } from '@/types';
 
 export const hatProduct: Product = {
   id: '1',
-  name: 'Premium Wool Fedora Hat',
-  description: 'A classic wool fedora hat with a timeless design. Perfect for both casual and formal occasions. Features a soft, comfortable fit and durable construction.',
-  price: 89.99,
-  originalPrice: 129.99,
+  name: 'Abstract Jungle Bucket Hat',
+  description: 'A bold bucket hat featuring an abstract jungle pattern in vibrant red tones. Perfect for making a statement while staying cool. Features a comfortable fit and artistic design.',
+  price: 49.99,
+  originalPrice: 69.99,
   images: [
-    'https://images.unsplash.com/photo-1556306535-38febf6782e7?w=800&h=800&fit=crop',
-    'https://images.unsplash.com/photo-1572307480813-ceb0e59d8325?w=800&h=800&fit=crop',
-    'https://images.unsplash.com/photo-1521369909029-2afed882baee?w=800&h=800&fit=crop',
-    'https://images.unsplash.com/photo-1556306535-38febf6782e7?w=800&h=800&fit=crop&crop=face',
+    '/images/abstract-bucket-hat-1.jpg',
+    '/images/abstract-bucket-hat-2.jpg',
+    '/images/abstract-bucket-hat-3.jpg',
   ],
   colors: [
-    { id: '1', name: 'Black', hex: '#000000', available: true },
-    { id: '2', name: 'Brown', hex: '#8B4513', available: true },
-    { id: '3', name: 'Navy', hex: '#000080', available: true },
-    { id: '4', name: 'Gray', hex: '#808080', available: false },
+    { id: '1', name: 'Red', hex: '#FF0000', available: true },
+    { id: '2', name: 'Yellow', hex: '#FFD700', available: true },
+    { id: '3', name: 'Orange', hex: '#FFA500', available: true },
   ],
   sizes: [
     { id: '1', name: 'S', available: true },
@@ -29,13 +27,13 @@ export const hatProduct: Product = {
   rating: 4.8,
   reviewCount: 127,
   inStock: true,
-  tags: ['fedora', 'wool', 'classic', 'formal', 'casual'],
+  tags: ['bucket hat', 'abstract', 'jungle', 'artistic', 'summer'],
   features: [
-    '100% Wool construction',
-    'Soft, comfortable fit',
-    'Timeless design',
-    'Suitable for all seasons',
-    'Handcrafted quality',
+    'Bold abstract jungle pattern',
+    'Premium cotton construction',
+    'Perfect for summer adventures',
+    'Artistic statement piece',
+    'Machine washable',
   ],
 };
 
